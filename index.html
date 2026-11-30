@@ -146,6 +146,12 @@ dialog ol{padding-left:18px}dialog li{margin:6px 0}
 .dep-icon{width:18px;height:18px;border-radius:5px;background:#0f1b2d;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)}
 footer{color:var(--mut);font-size:12.5px;padding:20px 0 40px;border-top:1px solid var(--line)}
 .skeleton{height:200px;display:grid;place-items:center;color:var(--mut)}
+@media (max-width:560px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi{padding:11px 12px}.kpi b{font-size:19px}
+  header.top .wrap{gap:8px}.badge{display:none}#btnAyuda{padding:7px 9px;font-size:12px}
+  .cmp .row{grid-template-columns:110px 1fr 52px}#map{height:360px}.search{min-width:0;width:100%}
+  .step{flex:0 0 150px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
